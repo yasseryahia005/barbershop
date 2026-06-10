@@ -77,11 +77,11 @@ export default function RootLayout({
               description:
                 "Barbier premium à Lourdes – coupes homme, dégradé, rasage traditionnel.",
               url: "https://barber-shop-lourdes.fr",
-              telephone: "+33-5-62-42-00-00",
+              telephone: "+33-6-61-64-05-79",
               email: "contact@barber-shop-lourdes.fr",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "12 Rue du Gave",
+                streetAddress: "20 Av. Général Baron Maransin",
                 addressLocality: "Lourdes",
                 postalCode: "65100",
                 addressCountry: "FR",

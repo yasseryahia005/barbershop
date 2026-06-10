@@ -109,7 +109,7 @@ export default function Footer({ lang }: { lang: "fr" | "en" }) {
                 <span className="text-sm">@barbershoplourdes</span>
               </a>
               <a
-                href="https://www.snapchat.com/Barbershop.65"
+                href="https://snapchat.com/t/oNreFcf6"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-white/40 hover:text-[#D4AF37] transition-colors duration-300 group"
