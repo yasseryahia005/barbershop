@@ -4,8 +4,7 @@ import { motion } from "framer-motion";
 
 export default function WhatsAppButton() {
   // Display includes + and spaces for readability, while wa.me expects digits only (country code + number)
-  const phoneDisplay = "+33 661640579";
-  const phone = "661640579";
+  const phone = "33 661640579";
   const message = encodeURIComponent("Bonjour, je souhaite prendre un rendez-vous chez Barber Shop Lourdes.");
   const href = `https://wa.me/${phone}?text=${message}`;
 

@@ -111,7 +111,7 @@ export default function Booking({ lang }: { lang: "fr" | "en" }) {
     }
 
     // Build WhatsApp message
-    const barberPhone = "+33 661640579";
+    const barberPhone = "33 661640579";
     const barberName = lang === "fr" ? "Barber Lotfi" : "Barber Lotfi";
 
     const notesLine = form.notes.trim() ? (lang === "fr" ? `\nNotes : ${form.notes}` : `\nNotes: ${form.notes}`) : "";
