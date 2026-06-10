@@ -9,7 +9,7 @@ const t = {
     title: "Contactez-Nous",
     sub: "Venez nous rendre visite au cœur de Lourdes.",
     address: "12 Rue du Gave, 65100 Lourdes",
-    phone: "+33 7 87 02 36 46",
+    phone: "+33661640579",
     email: "Barbershop.lourdes@gmail.com",
     hours: "Horaires d'ouverture",
     schedule: [
@@ -25,7 +25,7 @@ const t = {
     title: "Contact Us",
     sub: "Come visit us in the heart of Lourdes.",
     address: "12 Rue du Gave, 65100 Lourdes",
-    phone: "+33 7 87 02 36 46",
+    phone: "+33661640579",
     email: "Barbershop.lourdes@gmail.com",
     hours: "Opening Hours",
     schedule: [

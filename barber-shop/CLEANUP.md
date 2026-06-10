@@ -63,7 +63,7 @@
 1. Customer fills form
 2. Clicks "Confirmer la Réservation"
 3. WhatsApp opens automatically
-4. Message sent to: **+33 7 87 02 36 46**
+4. Message sent to: **+33661640579**
 5. Done! ✅
 
 **No backend needed. No database. No emails. Just pure WhatsApp messaging!**

@@ -234,7 +234,7 @@ All elements properly sized and touch-friendly.
 
 **Barber Shop Lourdes**
 - 📍 12 Rue du Gave, 65100 Lourdes
-- 📱 +33 7 87 02 36 46 (WhatsApp)
+  - 📱 +33661640579 (WhatsApp)
 - 📧 Barbershop.lourdes@gmail.com
 - 🕐 Lundi-Samedi 09h30-20h30
 - 🚫 Fermé le dimanche

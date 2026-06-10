@@ -72,7 +72,7 @@
 - [ ] Submit button: "Confirmer la Réservation"
 - [ ] WhatsApp message generates correctly
 - [ ] Format includes: Name, Phone, Service, Date, Time, Notes
-- [ ] Message target: +33 7 87 02 36 46 ✓
+- [ ] Message target: +33661640579 ✓
 
 ### 7. **Contact Section**
 - [ ] Address: "12 Rue du Gave, 65100 Lourdes" ✓

@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 export default function WhatsAppButton() {
-  const phone = "33787023646";
+  const phone = "3661640579";
   const message = encodeURIComponent("Bonjour, je souhaite prendre un rendez-vous chez Barber Shop Lourdes.");
   const href = `https://wa.me/${phone}?text=${message}`;
 

@@ -56,7 +56,7 @@ export default function Footer({ lang }: { lang: "fr" | "en" }) {
             </div>
             <p className="text-white/40 text-sm leading-relaxed max-w-xs mb-6">{tx.tagline}</p>
             <p className="text-white/30 text-xs">20, Av. Général Baron Maransin, 65100 Lourdes</p>
-            <p className="text-white/30 text-xs mt-1">+33 7 87 02 36 46</p>
+            <p className="text-white/30 text-xs mt-1">+33661640579</p>
             <p className="text-white/30 text-xs mt-1">
               <a href="mailto:Barbershop.lourdes@gmail.com" className="hover:text-[#D4AF37] transition-colors duration-300">
                 Barbershop.lourdes@gmail.com
@@ -107,6 +107,19 @@ export default function Footer({ lang }: { lang: "fr" | "en" }) {
                   <TikTokIcon className="w-4 h-4" />
                 </div>
                 <span className="text-sm">@barbershoplourdes</span>
+              </a>
+              <a
+                href="https://www.snapchat.com/Barbershop.65"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-white/40 hover:text-[#D4AF37] transition-colors duration-300 group"
+              >
+                <div className="w-8 h-8 border border-white/10 flex items-center justify-center group-hover:border-[#D4AF37]/40 transition-colors duration-300">
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+  <path d="M12.166 2C9.495 2 7.077 3.438 5.768 5.674c-.66 1.13-.88 2.361-.88 3.574v.463c-.43.19-.903.29-1.388.29-.43 0-.814-.1-1.1-.19l-.22-.07-.22.17c-.11.08-.17.21-.17.35 0 .33.28.63.77.84.11.05.5.19.5.19s-.06.24-.39.56c-.22.21-.22.56 0 .77.17.17.42.25.7.25.31 0 .63-.1.88-.28.39-.28.7-.28.84-.19.22.14.28.49.14.98-.42 1.47-1.82 2.43-3.15 3.01-.35.15-.56.49-.49.84.14.7 1.26.98 2.1 1.12.07.42.21.91.56 1.05.14.07.28.07.42.07.35 0 .7-.14 1.05-.28.49-.21 1.05-.42 1.75-.42.56 0 1.05.14 1.54.42.7.42 1.4.63 2.17.63.77 0 1.47-.21 2.17-.63.49-.28.98-.42 1.54-.42.7 0 1.26.21 1.75.42.35.14.7.28 1.05.28.14 0 .28 0 .42-.07.35-.14.49-.63.56-1.05.84-.14 1.96-.42 2.1-1.12.07-.35-.14-.69-.49-.84-1.33-.58-2.73-1.54-3.15-3.01-.14-.49-.08-.84.14-.98.14-.09.45-.09.84.19.25.18.57.28.88.28.28 0 .53-.08.7-.25.22-.21.22-.56 0-.77-.33-.32-.39-.56-.39-.56s.39-.14.5-.19c.49-.21.77-.51.77-.84 0-.14-.06-.27-.17-.35l-.22-.17-.22.07c-.286.09-.67.19-1.1.19-.485 0-.958-.1-1.388-.29v-.463c0-1.213-.22-2.444-.88-3.574C17.089 3.438 14.671 2 12 2h.166z"/>
+</svg>
+                </div>
+                <span className="text-sm">@Barbershop.65</span>
               </a>
             </div>
           </div>
