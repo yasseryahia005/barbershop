@@ -55,7 +55,7 @@ export default function Footer({ lang }: { lang: "fr" | "en" }) {
               </div>
             </div>
             <p className="text-white/40 text-sm leading-relaxed max-w-xs mb-6">{tx.tagline}</p>
-            <p className="text-white/30 text-xs">12 Rue du Gave, 65100 Lourdes</p>
+            <p className="text-white/30 text-xs">20, Av. Général Baron Maransin, 65100 Lourdes</p>
             <p className="text-white/30 text-xs mt-1">+33 7 87 02 36 46</p>
             <p className="text-white/30 text-xs mt-1">
               <a href="mailto:Barbershop.lourdes@gmail.com" className="hover:text-[#D4AF37] transition-colors duration-300">
